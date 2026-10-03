@@ -51,3 +51,7 @@
   q. [SpatialScope](https://www.nature.com/articles/s41467-023-43629-w)
   r. [ConceptCLIP](https://www.nature.com/articles/s41551-026-01764-x)
   s. [NetAct](https://pubmed.ncbi.nlm.nih.gov/36575445/)
+
+
+# [Linkedin](www.linkedin.com/in/venkatesh-joshi-256b74125) 
+# [Resume]()
