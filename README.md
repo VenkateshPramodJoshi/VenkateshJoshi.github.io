@@ -87,4 +87,4 @@ Dual Degree in Biotechnology and Biochemical Engineering, IIT Kharagpur, West Be
 ## Remaining Profiles: 
 
 ### 1. [Linkedin](https://www.linkedin.com/in/venkatesh-joshi-256b74125/?isSelfProfile=true) 
-### 2. [Resume]()
+### 2. [Resume](https://github.com/ShogoMakishima22/ShogoMakishima22.github.io/blob/8fe8c0c08d8dc95253265ecc87a768a40b931180/Copy%20of%20Resume_CV%20(1).pdf)
