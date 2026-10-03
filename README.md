@@ -9,7 +9,7 @@
 
 
 ## Getting Started:
-## Topics you need to know before starting working on medical imaging:
+### Topics you need to know before starting working on medical imaging:
 
 ### 1.Mathematics:
        a. Vectors and Dimenions
