@@ -53,9 +53,12 @@
 ### 
 
 ### Vision Features:
-    a. Patch Extraction
-    b. Color Normalisation
-    c.  
+    a. Preprocessing:
+      1. Patch Extraction
+      2. Color Normalisation
+    c. Feature Extraction
+    d. Classification
+    e. Inference
 
 ## Articles for deeper understanding:
   a. [Feature Normalization](https://arxiv.org/abs/2503.19545) 
