@@ -12,7 +12,7 @@
 ### Topics you need to know before starting working on medical imaging:
 
 ### 1.Mathematics:
-       a. Vectors and Dimenions
+       a. Vectors and Dimensions
        b. Linear Algebra
        c. Partial Differential Equations
        d. Numerical Solutions of PDE
