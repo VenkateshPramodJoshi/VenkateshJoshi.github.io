@@ -81,7 +81,7 @@
   r. [ConceptCLIP](https://www.nature.com/articles/s41551-026-01764-x)
   s. [NetAct](https://pubmed.ncbi.nlm.nih.gov/36575445/)
   t. [SPARK](https://www.nature.com/articles/s41591-026-04357-y)
-  u. [Causality in Biomarkers](nature.com/articles/s41551-026-01616-8)
+  u. [Causality in Biomarkers](https://www.nature.com/articles/s41551-026-01616-8)
 
 
 ## Remaining Profiles: 
