@@ -22,7 +22,8 @@
 ### 2. Computer Science:
        a. Python 101
        b. Data Structures and Algorithms 101
-       b. Working with libraries like CV2, PyTorch, tiatoolbox, OpenCv etc.
+       c. Computer Vision 101
+       d. Working with libraries like CV2, PyTorch, tiatoolbox, OpenCv etc.
 
 ### 3. Biological Sciences:
        a. Human Anatomy 101
