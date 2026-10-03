@@ -45,3 +45,4 @@
   k. [GECKO]('https://arxiv.org/abs/2504.01009')
   l. [CNN Review in Computer Vision]('https://link.springer.com/article/10.1007/s10462-024-10721-6')
   m. [Holistically Nested Edge Detection]('https://arxiv.org/abs/1504.06375')
+  n. [Review paper on use of ViT in CV](https://ieeexplore.ieee.org/document/11007557)
