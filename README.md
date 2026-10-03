@@ -80,6 +80,7 @@
   q. [SpatialScope](https://www.nature.com/articles/s41467-023-43629-w)
   r. [ConceptCLIP](https://www.nature.com/articles/s41551-026-01764-x)
   s. [NetAct](https://pubmed.ncbi.nlm.nih.gov/36575445/)
+  t. [SPARK](https://www.nature.com/articles/s41591-026-04357-y)
 
 
 ## Remaining Profiles: 
