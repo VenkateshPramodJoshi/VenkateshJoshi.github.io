@@ -3,9 +3,6 @@ MS in Bioinformatics, Indiana University, Indianapolis, USA                     
 
 Dual Degree in Biotechnology and Biochemical Engineering, IIT Kharagpur, West Bengal, India             2015-2020.
 
-  
-Includes interesting content read and worked on since 2025.
-
 
 ## Konichiwa guys,
  This is a blog of the work I pursued in the past 2 years. I am currently working through my masters in Bioinformatics from Indiana University. I am currently exploring the field of medical imaging focussing on histopahology vision language framework and also spatial genomics and transcriptomics. I am also working towards a multimodal integration of vision, morhplogical characteristics and genomics signature for prostate cancer. Overall my interest lies in exploring the use computer vision in disease prognosis and diagnosis as well as towards making sense of the genomic signatures when connected with these vision and morphological characteristics in a n-dimensional vector space.
