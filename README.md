@@ -7,3 +7,25 @@
 
 ### I will be sharing the articles that I found interesting and worth reading and also what my insights were from each of the articles that I came across. I would also be sharing my view on what would be the best workflow when working with digital pathology.
 
+
+# Getting Started:
+## Topics you need to know before starting working on medical imaging:
+
+### 1.Mathematics:
+       a. Vectors and Dimenions
+       b. Linear Algebra
+       c. Partial Differential Equations
+       d. Numerical Solutions of PDE
+       e. Probability and Statistics
+       f. Stochastic processes
+
+2. Computer Science:
+   a. Python 101
+   b. Working with libraries like CV2, PyTorch, tiatoolbox, OpenCv etc.
+
+3. Biological Sciences:
+   a. Human Anatomy 101
+   b. Cell and Molecular Biology 101
+   c. Molecular Genetics 101
+   d. Bioinformatics 101
+   e. Working with Gene Sequencing Data 101
