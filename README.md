@@ -1,7 +1,9 @@
 # Venkatesh Joshi
-#### MS in Bioinformatics, Indiana University 2025-2027
-#### Dual Degree in Biotechnology and Biochemical Engineering from Indian Insitute of Technology, Kharagpur 2015-2020
-  Includes interesting content read and worked on since 2025.
+#### -MS in Bioinformatics, Indiana University 2025-2027
+#### -Dual Degree in Biotechnology and Biochemical Engineering from Indian Insitute of Technology, Kharagpur 2015-2020
+  
+  
+Includes interesting content read and worked on since 2025.
 
 
 ## Konichiwa guys,
@@ -50,9 +52,7 @@
       7. Check for the levels of the WSI. A WSI is a solid object hence the images are captured at various levels and then overlayed in a pyramidal form.
       8. The processing changes vastly based on the number of levels of WSI. We need to pick the level based on our need.
       9. Check the resolution of the image the number of pixels depend on the total resolution of the image.
-      
-
-### 
+       
 
 ### Vision Features:
     a. Preprocessing:
