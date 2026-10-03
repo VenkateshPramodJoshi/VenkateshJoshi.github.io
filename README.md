@@ -42,7 +42,13 @@
       1. Check the MetaData of WSI.
       2. Look for the type of scanner used.(Aperio/Motic or Huron are the most common ones).
       3. Software used to exract this Image and storage(eg. ImageScope, Qupath etc.)
-      2. look for variables pointing out to resolution. The varriables don't usually show up as 20x or 40x magnification. The unit of measurement is in microns per pixel. if the value is close to 0.25 then it's a 40x if it's around 0.5 then the magnification lies at 20x.
+      4. look for variables pointing out to resolution. 
+      5. The varriables don't usually show up as 20x or 40x magnification. The unit of measurement is in microns per pixel. if the value is close to 0.25 then it's a 40x if it's around 0.5 then the magnification lies at 20x.
+      6. Check for the color space in which the Image is captured (eg. RGB or RGBA).
+      7. Check for the levels of the WSI. A WSI is a solid object hence the images are captured at various levels and then overlayed in a pyramidal form.
+      8. The processing changes vastly based on the number of levels of WSI. We need to pick the level based on our need.
+      9. Check the resolution of the image the number of pixels depend on the total resolution of the image.
+      10.   
       
 
 ### 
