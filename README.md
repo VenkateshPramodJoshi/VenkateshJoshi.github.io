@@ -1,4 +1,4 @@
-# ShogoMakishima22.github.io
+# Venkatesh Joshi
   Includes interesting content read and worked on since 2025
 
 
@@ -30,3 +30,8 @@
        c. Molecular Genetics 101
        d. Bioinformatics 101
        e. Working with Gene Sequencing Data 101
+
+## Articles:
+   
+
+
