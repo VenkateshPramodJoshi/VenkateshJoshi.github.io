@@ -1,7 +1,7 @@
 # Venkatesh Joshi
 MS in Bioinformatics, Indiana University, Indianapolis, USA                                              2025-2027.
 
-Graduate Research Assistant at [AIMedLab:](https://shiradkar.lab.iu.edu)
+Graduate Research Assistant at [AIMedLab](https://shiradkar.lab.iu.edu)                                  2025-Present.
 
 Dual Degree in Biotechnology and Biochemical Engineering, IIT Kharagpur, West Bengal, India              2015-2020.
 
