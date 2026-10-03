@@ -55,5 +55,5 @@
 
 ## Remaining Profiles: 
 
-### 1. [Linkedin](www.linkedin.com/in/venkatesh-joshi-256b74125) 
+### 1. [Linkedin](https://www.linkedin.com/in/venkatesh-joshi-256b74125/?isSelfProfile=true) 
 ### 2. [Resume]()
