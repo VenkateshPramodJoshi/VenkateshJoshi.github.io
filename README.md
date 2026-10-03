@@ -5,7 +5,7 @@
 # Konichiwa guys,
  This is a description of the work that I have pursued in the past 2 years. I am currently prusuing my masters in the field of Bioinformatics from Indiana University. I am currently exploring the field of  medical imaging focussing on histopahology vision language framework and also spatial genomics and transcriptomics. I am also working towards a multimodal intergration of vision, morhplogical characteristics and genomics signature for prostate cancer. Overall my interest lies in exploring the use computer vision in disease prognosis and diagnosis as well as towards making sense of the genomic signatures when connected with these vision and morphological characteristics in a n-dimensional vector space.
 
-### I will be sharing the articles that I found interesting and worth reading and also what my insights were from each of the articles that I came across. I would also be sharing my view on what would be the best workflow when working with digital pathology.
+##### I will be sharing the articles that I found interesting and worth reading and also what my insights were from each of the articles that I came across. I would also be sharing my view on what would be the best workflow when working with digital pathology.
 
 
 # Getting Started:
@@ -19,13 +19,13 @@
        e. Probability and Statistics
        f. Stochastic processes
 
-2. Computer Science:
-   a. Python 101
-   b. Working with libraries like CV2, PyTorch, tiatoolbox, OpenCv etc.
+### 2. Computer Science:
+       a. Python 101
+       b. Working with libraries like CV2, PyTorch, tiatoolbox, OpenCv etc.
 
-3. Biological Sciences:
-   a. Human Anatomy 101
-   b. Cell and Molecular Biology 101
-   c. Molecular Genetics 101
-   d. Bioinformatics 101
-   e. Working with Gene Sequencing Data 101
+### 3. Biological Sciences:
+       a. Human Anatomy 101
+       b. Cell and Molecular Biology 101
+       c. Molecular Genetics 101
+       d. Bioinformatics 101
+       e. Working with Gene Sequencing Data 101
