@@ -48,3 +48,6 @@
   n. [Review paper on use of ViT in CV](https://ieeexplore.ieee.org/document/11007557)
   o. [EDTER](https://arxiv.org/abs/2203.08566)
   p. [HoverNet](https://arxiv.org/abs/1812.06499)
+  q. [SpatialScope](https://www.nature.com/articles/s41467-023-43629-w)
+  r. [ConceptCLIP](https://www.nature.com/articles/s41551-026-01764-x)
+  s. [NetAct](https://pubmed.ncbi.nlm.nih.gov/36575445/)
