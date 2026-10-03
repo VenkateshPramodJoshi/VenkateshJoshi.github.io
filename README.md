@@ -32,6 +32,17 @@
        d. Bioinformatics 101
        e. Working with Gene Sequencing Data 101
 
+
+
+## Workflow:
+
+#### Before starting working on the workflow make sure to create your university of any Institution account on [HuggingFace](https://huggingface.co).
+
+### Vision Features:
+    a. Patch Extraction
+    b. Color Normalisation
+    c.  
+
 ## Articles for deeper understanding:
   a. [Feature Normalization](https://arxiv.org/abs/2503.19545) 
   b. [CLIP_foundational_paper](https://arxiv.org/abs/2103.00020)
