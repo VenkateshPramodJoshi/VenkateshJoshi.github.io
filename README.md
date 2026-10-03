@@ -56,6 +56,7 @@
     a. Preprocessing:
       1. Patch Extraction
       2. Color Normalisation
+      3. Patch Stitching(Optional)
     c. Feature Extraction
     d. Classification
     e. Inference
