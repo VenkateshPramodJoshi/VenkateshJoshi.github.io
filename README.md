@@ -33,6 +33,6 @@
        e. Working with Gene Sequencing Data 101
 
 ## Articles:
-  [Feature Normalization]('https://arxiv.org/pdf/2503.19545') 
-
+  [Feature Normalization]('https://arxiv.org/abs/2503.19545') 
+  [CLIP_foundational_paper]('https://arxiv.org/abs/2103.00020')
 
