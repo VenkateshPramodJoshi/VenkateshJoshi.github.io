@@ -53,7 +53,7 @@
   s. [NetAct](https://pubmed.ncbi.nlm.nih.gov/36575445/)
 
 
-# Remaining Profiles: 
+## Remaining Profiles: 
 
 ### 1. [Linkedin](www.linkedin.com/in/venkatesh-joshi-256b74125) 
 ### 2. [Resume]()
