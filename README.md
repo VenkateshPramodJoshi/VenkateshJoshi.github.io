@@ -1,5 +1,5 @@
 # Venkatesh Joshi
-MS in Bioinformatics, Indiana University,Indianapolis, USA                                              2025-2027.
+MS in Bioinformatics, Indiana University, Indianapolis, USA                                              2025-2027.
 
 Dual Degree in Biotechnology and Biochemical Engineering, IIT Kharagpur, West Bengal, India             2015-2020.
   
