@@ -21,6 +21,7 @@
 
 ### 2. Computer Science:
        a. Python 101
+       b. Data Structures and Alogrithms 101
        b. Working with libraries like CV2, PyTorch, tiatoolbox, OpenCv etc.
 
 ### 3. Biological Sciences:
