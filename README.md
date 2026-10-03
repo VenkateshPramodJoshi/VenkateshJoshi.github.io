@@ -38,4 +38,5 @@
     c. [Sim_VLM]('https://arxiv.org/abs/2108.10904')
     d. [Context Aware Padding]('https://arxiv.org/abs/2109.07854')
     e. [Coca]('https://arxiv.org/abs/2205.01917')
+    f. [CLIP-IT]('https://ieeexplore.ieee.org/document/11491958')
 
