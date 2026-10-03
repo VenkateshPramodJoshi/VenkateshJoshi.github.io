@@ -14,7 +14,7 @@ Dual Degree in Biotechnology and Biochemical Engineering, IIT Kharagpur, West Be
 
 
 ### Work Published and Submitted:
-1. [SPIE]()
+1. [SPIE](https://github.com/ShogoMakishima22/ShogoMakishima22.github.io/blob/b8430a57a4f9575070ae7c4f1d42ee94da326736/final2.pdf)
 2. [IUSCC Cancer Symposium Poster Presentation: Poster #122](https://cancer.iu.edu/pdf/crd/abstracts/2026_crd_abstract_book.pdf)
 3. [CoModeration of Session on Cancer Treatments](https://cancer.iu.edu/education/events/cancer_burden_across_indiana.html)
 
