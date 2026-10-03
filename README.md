@@ -33,7 +33,9 @@
        e. Working with Gene Sequencing Data 101
 
 ## Articles:
-  a. [Feature Normalization]('https://arxiv.org/abs/2503.19545') 
-  b. [CLIP_foundational_paper]('https://arxiv.org/abs/2103.00020')
-  c. [Sim_VLM]('https://arxiv.org/abs/2108.10904')
+    a. [Feature Normalization]('https://arxiv.org/abs/2503.19545') 
+    b. [CLIP_foundational_paper]('https://arxiv.org/abs/2103.00020')
+    c. [Sim_VLM]('https://arxiv.org/abs/2108.10904')
+    d. [Context Aware Padding]('https://arxiv.org/abs/2109.07854')
+    e. [Coca]('https://arxiv.org/abs/2205.01917')
 
