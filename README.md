@@ -1,5 +1,5 @@
 # Venkatesh Joshi
-  Includes interesting content read and worked on since 2025
+  Includes interesting content read and worked on since 2025.
 
 
 # Konichiwa guys,
