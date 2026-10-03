@@ -13,6 +13,11 @@ Dual Degree in Biotechnology and Biochemical Engineering, IIT Kharagpur, West Be
 ##### I will be sharing the articles that I found interesting, worth reading and also what my insights were from each of the articles that I came across. I would also be sharing my view on what would be the best workflow when working with digital pathology.
 
 
+### Work Published and Submitted:
+    1. [SPIE]()
+    2. [IUSCC Cancer Symposium Poster Presentation: Poster #122](https://cancer.iu.edu/pdf/crd/abstracts/2026_crd_abstract_book.pdf)
+    3. [CoModeration of Session on Cancer Treatments](https://cancer.iu.edu/education/events/cancer_burden_across_indiana.html)
+
 ## Getting Started:
 ### Topics you need to know before starting working on medical imaging:
 
