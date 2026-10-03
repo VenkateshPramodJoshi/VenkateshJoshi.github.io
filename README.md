@@ -33,10 +33,13 @@
        e. Working with Gene Sequencing Data 101
 
 ## Articles:
-    a. [Feature Normalization]('https://arxiv.org/abs/2503.19545') 
-    b. [CLIP_foundational_paper]('https://arxiv.org/abs/2103.00020')
-    c. [Sim_VLM]('https://arxiv.org/abs/2108.10904')
-    d. [Context Aware Padding]('https://arxiv.org/abs/2109.07854')
-    e. [Coca]('https://arxiv.org/abs/2205.01917')
-    f. [CLIP-IT]('https://ieeexplore.ieee.org/document/11491958')
-
+  a. [Feature Normalization]('https://arxiv.org/abs/2503.19545') 
+  b. [CLIP_foundational_paper]('https://arxiv.org/abs/2103.00020')
+  c. [Sim_VLM]('https://arxiv.org/abs/2108.10904')
+  d. [Context Aware Padding]('https://arxiv.org/abs/2109.07854')
+  e. [Coca]('https://arxiv.org/abs/2205.01917')
+  f. [CLIP-IT]('https://ieeexplore.ieee.org/document/11491958')
+  g. [CONCH]('https://www.nature.com/articles/s41591-024-02856-4')
+  h. [Survey on Foundational Models]('https://arxiv.org/abs/2501.15724')
+  i. [Fine Tuning Foundational Models]('https://arxiv.org/abs/2607.22861')
+  k. [GECKO]('https://arxiv.org/abs/2504.01009')
