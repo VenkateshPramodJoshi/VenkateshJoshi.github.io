@@ -36,7 +36,7 @@
 
 ## Workflow:
 
-#### Before starting working on the workflow make sure to create your university of any Institution account on [HuggingFace](https://huggingface.co).
+#### Before starting working on the workflow make sure to signup using your university or institution account on [HuggingFace](https://huggingface.co).
 
 ### Vision Features:
     a. Patch Extraction
