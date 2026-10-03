@@ -8,7 +8,7 @@
 ##### I will be sharing the articles that I found interesting and worth reading and also what my insights were from each of the articles that I came across. I would also be sharing my view on what would be the best workflow when working with digital pathology.
 
 
-# Getting Started:
+## Getting Started:
 ## Topics you need to know before starting working on medical imaging:
 
 ### 1.Mathematics:
