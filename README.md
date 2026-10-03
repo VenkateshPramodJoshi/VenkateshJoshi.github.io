@@ -43,3 +43,4 @@
   h. [Survey on Foundational Models]('https://arxiv.org/abs/2501.15724')
   i. [Fine Tuning Foundational Models]('https://arxiv.org/abs/2607.22861')
   k. [GECKO]('https://arxiv.org/abs/2504.01009')
+  l. [CNN Review in Computer Vision]('https://link.springer.com/article/10.1007/s10462-024-10721-6')
