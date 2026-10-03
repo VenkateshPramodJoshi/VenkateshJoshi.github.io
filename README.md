@@ -32,7 +32,7 @@
        d. Bioinformatics 101
        e. Working with Gene Sequencing Data 101
 
-## Articles to refer to for deeper understanding:
+## Articles for deeper understanding:
   a. [Feature Normalization](https://arxiv.org/abs/2503.19545) 
   b. [CLIP_foundational_paper](https://arxiv.org/abs/2103.00020)
   c. [Sim_VLM](https://arxiv.org/abs/2108.10904)
