@@ -38,6 +38,15 @@
 
 #### Before starting working on the workflow make sure to signup using your university or institution account on [HuggingFace](https://huggingface.co).
 
+##### Now when we are looking at any Whole Mount Image or Prostate Biopsies the first step as a part of ensuring a smooth working of the pipeline built is inspecting the Whole Slide Image(WSI) or whole mounts. This is done in following steps:
+      1. Check the MetaData of WSI.
+      2. Look for the type of scanner used.(Aperio/Motic or Huron are the most common ones).
+      3. Software used to exract this Image and storage(eg. ImageScope, Qupath etc.)
+      2. look for variables pointing out to resolution. The varriables don't usually show up as 20x or 40x magnification. The unit of measurement is in microns per pixel. if the value is close to 0.25 then it's a 40x if it's around 0.5 then the magnification lies at 20x.
+      
+
+### 
+
 ### Vision Features:
     a. Patch Extraction
     b. Color Normalisation
