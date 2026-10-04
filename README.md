@@ -69,7 +69,7 @@ a. Preprocessing:
 b. Feature Extraction:
    1. [UNI/UNI-2](https://huggingface.co/MahmoodLab/UNI2-h)
    2. [CONCH](https://huggingface.co/MahmoodLab/CONCH)
-   3. [MIL](https://github.com/bmi-imaginelab/GECKO)
+   3. [MIL](https://github.com/bmi-imaginelab/GECKO):
       i. Morphological Concepts
       ii. Genomics RNA seq analysis
       
@@ -80,8 +80,8 @@ c. Classification
 e. Inference
     1. Attention Mechanism
     2. Statistical Tests:
-        i. Hypothesis Testing
-        ii. Wilcoxon Rank Test
+       i. Hypothesis Testing
+       ii. Wilcoxon Rank Test
 
 
 ## Articles for deeper understanding:
