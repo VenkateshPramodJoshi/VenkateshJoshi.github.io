@@ -61,16 +61,16 @@ Dual Degree in Biotechnology and Biochemical Engineering, IIT Kharagpur, West Be
 
 
 ### Vision Features:
-    a. Preprocessing:
-      1. [Patch Extraction](https://github.com/smujiang/WSITools/blob/5f47fa7e3e7506b919330d5da56aa5db8987265e/docs/patch_extraction/patch_extraction.md)
-      2. Color Normalisation[https://github.com/rendeirolab/stainx]
-      3. Patch Stitching(Optional)
-    c. Feature Extraction
-      1. UNI/UNI-2
-      2. CONCH
-      3. MIL
-         i. Morphological Concepts
-         ii. Genomics RNA seq analysis
+ a. Preprocessing:
+   1. [Patch Extraction](https://github.com/smujiang/WSITools/blob/5f47fa7e3e7506b919330d5da56aa5db8987265e/docs/patch_extraction/patch_extraction.md)
+   2. Color Normalisation[https://github.com/rendeirolab/stainx]
+   3. Patch Stitching(Optional)
+ b. Feature Extraction
+   1. [UNI/UNI-2](https://huggingface.co/MahmoodLab/UNI2-h)
+   2. [CONCH](https://huggingface.co/MahmoodLab/CONCH)
+   3. [MIL](https://github.com/bmi-imaginelab/GECKO)
+      i. Morphological Concepts
+      ii. Genomics RNA seq analysis
     d. Classification
       1. Binary Classifier
       2. MILClassifier
