@@ -72,7 +72,6 @@ b. Feature Extraction:
    3. [MIL](https://github.com/bmi-imaginelab/GECKO):
 
       i. Morphological Concepts
-
       ii. Genomics RNA seq analysis
       
 c. Classification
