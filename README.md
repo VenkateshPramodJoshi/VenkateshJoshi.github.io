@@ -70,8 +70,9 @@ b. Feature Extraction:
    1. [UNI/UNI-2](https://huggingface.co/MahmoodLab/UNI2-h)
    2. [CONCH](https://huggingface.co/MahmoodLab/CONCH)
    3. [MIL](https://github.com/bmi-imaginelab/GECKO):
-i. Morphological Concepts
-ii. Genomics RNA seq analysis
+
+      i. Morphological Concepts
+      ii. Genomics RNA seq analysis
       
 c. Classification
     1. Binary Classifier
