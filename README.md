@@ -80,6 +80,7 @@ c. Classification
     2. MILClassifier
     
 e. Inference
+
     1. Attention Mechanism
 
     2. Statistical Tests:
