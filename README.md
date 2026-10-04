@@ -80,8 +80,8 @@ c. Classification
 e. Inference
     1. Attention Mechanism
     2. Statistical Tests:
-       i. Hypothesis Testing
-       ii. Wilcoxon Rank Test
+      i. Hypothesis Testing
+      ii. Wilcoxon Rank Test
 
 
 ## Articles for deeper understanding:
