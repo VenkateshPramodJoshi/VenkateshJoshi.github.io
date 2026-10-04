@@ -58,16 +58,28 @@ Dual Degree in Biotechnology and Biochemical Engineering, IIT Kharagpur, West Be
       7. Check for the levels of the WSI. A WSI is a solid object hence the images are captured at various levels and then overlayed in a pyramidal form.
       8. The processing changes vastly based on the number of levels of WSI. We need to pick the level based on our need.
       9. Check the resolution of the image the number of pixels depend on the total resolution of the image.
-       
+
 
 ### Vision Features:
     a. Preprocessing:
-      1. Patch Extraction
+      1. [Patch Extraction]()
       2. Color Normalisation
       3. Patch Stitching(Optional)
     c. Feature Extraction
+      1. UNI/UNI-2
+      2. CONCH
+      3. MIL
+         i. Morphological Concepts
+         ii. Genomics RNA seq analysis
     d. Classification
+      1. Binary Classifier
+      2. MILClassifier
     e. Inference
+      1. Attention Mechanism
+      2. Statistical Tests:
+         i. Hypothesis Testing
+         ii. Wilcoxon Rank Test
+
 
 ## Articles for deeper understanding:
   a. [Feature Normalization](https://arxiv.org/abs/2503.19545) 
