@@ -62,8 +62,8 @@ Dual Degree in Biotechnology and Biochemical Engineering, IIT Kharagpur, West Be
 
 ### Vision Features:
     a. Preprocessing:
-      1. [Patch Extraction]()
-      2. Color Normalisation
+      1. [Patch Extraction](https://github.com/smujiang/WSITools/blob/5f47fa7e3e7506b919330d5da56aa5db8987265e/docs/patch_extraction/patch_extraction.md)
+      2. Color Normalisation[https://github.com/rendeirolab/stainx]
       3. Patch Stitching(Optional)
     c. Feature Extraction
       1. UNI/UNI-2
