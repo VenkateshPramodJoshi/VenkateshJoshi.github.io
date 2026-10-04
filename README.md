@@ -65,7 +65,8 @@ Dual Degree in Biotechnology and Biochemical Engineering, IIT Kharagpur, West Be
    1. [Patch Extraction](https://github.com/smujiang/WSITools/blob/5f47fa7e3e7506b919330d5da56aa5db8987265e/docs/patch_extraction/patch_extraction.md)
    2. Color Normalisation[https://github.com/rendeirolab/stainx]
    3. Patch Stitching(Optional)
- b. Feature Extraction
+
+ b. Feature Extraction:
    1. [UNI/UNI-2](https://huggingface.co/MahmoodLab/UNI2-h)
    2. [CONCH](https://huggingface.co/MahmoodLab/CONCH)
    3. [MIL](https://github.com/bmi-imaginelab/GECKO)
