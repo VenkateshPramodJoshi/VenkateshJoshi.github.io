@@ -72,14 +72,16 @@ Dual Degree in Biotechnology and Biochemical Engineering, IIT Kharagpur, West Be
    3. [MIL](https://github.com/bmi-imaginelab/GECKO)
       i. Morphological Concepts
       ii. Genomics RNA seq analysis
-    d. Classification
-      1. Binary Classifier
-      2. MILClassifier
-    e. Inference
-      1. Attention Mechanism
-      2. Statistical Tests:
-         i. Hypothesis Testing
-         ii. Wilcoxon Rank Test
+      
+ c. Classification
+     1. Binary Classifier
+     2. MILClassifier
+    
+  e. Inference
+     1. Attention Mechanism
+     2. Statistical Tests:
+        i. Hypothesis Testing
+        ii. Wilcoxon Rank Test
 
 
 ## Articles for deeper understanding:
