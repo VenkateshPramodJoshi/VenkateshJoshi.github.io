@@ -109,6 +109,8 @@ e. Inference
   s. [NetAct](https://pubmed.ncbi.nlm.nih.gov/36575445/)
   t. [SPARK](https://www.nature.com/articles/s41591-026-04357-y)
   u. [Causality in Biomarkers](https://www.nature.com/articles/s41551-026-01616-8)
+  v. [TITAN](https://www.nature.com/articles/s41591-025-03982-3)
+  W. [TANGLE](https://arxiv.org/pdf/2405.11618)
 
 
 ## Remaining Profiles: 
