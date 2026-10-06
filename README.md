@@ -110,7 +110,9 @@ e. Inference
   t. [SPARK](https://www.nature.com/articles/s41591-026-04357-y)
   u. [Causality in Biomarkers](https://www.nature.com/articles/s41551-026-01616-8)
   v. [TITAN](https://www.nature.com/articles/s41591-025-03982-3)
-  W. [TANGLE](https://arxiv.org/pdf/2405.11618)
+  w. [TANGLE](https://arxiv.org/pdf/2405.11618)
+  x. [Label Free concept map MIL](https://arxiv.org/abs/2501.02922)
+  
 
 
 ## Remaining Profiles: 
