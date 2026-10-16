@@ -100,28 +100,39 @@ e. Inference
   g. [Context Aware Padding](https://arxiv.org/abs/2109.07854)
   h. [Coca](https://arxiv.org/abs/2205.01917)
   i. [CLIP-IT](https://ieeexplore.ieee.org/document/11491958)
+  j. [Bi-directional Cascade Edge Detection](https://arxiv.org/pdf/1902.10903)
 
 ### Histopathology:
-  j. [Feature Normalization](https://arxiv.org/abs/2503.19545) 
-  k. [Survey on Foundational Models](https://arxiv.org/abs/2501.15724)
-  l. [Fine Tuning Foundational Models](https://arxiv.org/abs/2607.22861)
-  m. [CONCH](https://www.nature.com/articles/s41591-024-02856-4)
-  n. [GECKO](https://arxiv.org/abs/2504.01009)
-  o. [HoverNet](https://arxiv.org/abs/1812.06499)
-  p. [NetAct](https://pubmed.ncbi.nlm.nih.gov/36575445/)
-  q. [SPARK](https://www.nature.com/articles/s41591-026-04357-y)
+  k. [Feature Normalization](https://arxiv.org/abs/2503.19545) 
+  l. [Survey on Foundational Models](https://arxiv.org/abs/2501.15724)
+  m. [Fine Tuning Foundational Models](https://arxiv.org/abs/2607.22861)
+  n. [CONCH](https://www.nature.com/articles/s41591-024-02856-4)
+  o. [GECKO](https://arxiv.org/abs/2504.01009)
+  p. [HoverNet](https://arxiv.org/abs/1812.06499)
+  q. [NetAct](https://pubmed.ncbi.nlm.nih.gov/36575445/)
+  r. [SPARK](https://www.nature.com/articles/s41591-026-04357-y)
   s. [TITAN](https://www.nature.com/articles/s41591-025-03982-3)
   t. [TANGLE](https://arxiv.org/pdf/2405.11618)
   u. [Label Free concept map MIL](https://arxiv.org/abs/2501.02922)
 
   ### Spatial Genomics, ScRNA, BulkRNA and Pathway Analysis:
   v. [SpatialScope](https://www.nature.com/articles/s41467-023-43629-w)
-
-
-  ### New Mutlimodal Papers:
-  w. [ConceptCLIP](https://www.nature.com/articles/s41551-026-01764-x)
-  x. [Causality in Biomarkers](https://www.nature.com/articles/s41551-026-01616-8)
+  w. [BulkRNA to Spatial Transcriptomics](https://link.springer.com/article/10.1186/s40246-025-00884-w)
+  x. [Bulk RNA and Spatial Transcriptomics on Cancer](https://onlinelibrary.wiley.com/doi/full/10.1111/cas.70413)
+  y. [Latent Encoder of Bulk RNA seqdata bMAE](https://www.biorxiv.org/content/10.64898/2026.03.03.709470v1)
   
+  
+  ### New Mutlimodal Papers:
+  z. [rnaseq and wsi](https://www.biorxiv.org/content/10.1101/2025.11.24.689710v1)
+  aa. [ConceptCLIP](https://www.nature.com/articles/s41551-026-01764-x)
+  bb. [Causality in Biomarkers](https://www.nature.com/articles/s41551-026-01616-8)
+  cc. [Overview](https://link.springer.com/article/10.1007/s12325-025-03212-9)
+  dd. [HEIST](https://arxiv.org/abs/2506.11152)
+
+  ### Clinical Applicability of MultiModal Prognosis and Diagnosis:
+  ee. [VLM survival_analysis_for_clincial_outcomes](https://arxiv.org/abs/2409.09369)
+  ff. [Gleason_Grade_Group_Identifier](https://link.springer.com/chapter/10.1007/978-3-032-05182-0_19)
+  gg. [Non_DL_clinical outcome prediction_for_cancer](https://www.nature.com/articles/s41698-021-00174-3)
 
 
   
