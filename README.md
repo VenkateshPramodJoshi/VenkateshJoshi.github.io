@@ -89,29 +89,41 @@ e. Inference
 
 
 ## Articles for deeper understanding:
-  a. [Feature Normalization](https://arxiv.org/abs/2503.19545) 
-  b. [CLIP_foundational_paper](https://arxiv.org/abs/2103.00020)
-  c. [Sim_VLM](https://arxiv.org/abs/2108.10904)
-  d. [Context Aware Padding](https://arxiv.org/abs/2109.07854)
-  e. [Coca](https://arxiv.org/abs/2205.01917)
-  f. [CLIP-IT](https://ieeexplore.ieee.org/document/11491958)
-  g. [CONCH](https://www.nature.com/articles/s41591-024-02856-4)
-  h. [Survey on Foundational Models](https://arxiv.org/abs/2501.15724)
-  i. [Fine Tuning Foundational Models](https://arxiv.org/abs/2607.22861)
-  k. [GECKO](https://arxiv.org/abs/2504.01009)
-  l. [CNN Review in Computer Vision](https://link.springer.com/article/10.1007/s10462-024-10721-6)
-  m. [Holistically Nested Edge Detection](https://arxiv.org/abs/1504.06375)
-  n. [Review paper on use of ViT in CV](https://ieeexplore.ieee.org/document/11007557)
-  o. [EDTER](https://arxiv.org/abs/2203.08566)
-  p. [HoverNet](https://arxiv.org/abs/1812.06499)
-  q. [SpatialScope](https://www.nature.com/articles/s41467-023-43629-w)
-  r. [ConceptCLIP](https://www.nature.com/articles/s41551-026-01764-x)
-  s. [NetAct](https://pubmed.ncbi.nlm.nih.gov/36575445/)
-  t. [SPARK](https://www.nature.com/articles/s41591-026-04357-y)
-  u. [Causality in Biomarkers](https://www.nature.com/articles/s41551-026-01616-8)
-  v. [TITAN](https://www.nature.com/articles/s41591-025-03982-3)
-  w. [TANGLE](https://arxiv.org/pdf/2405.11618)
-  x. [Label Free concept map MIL](https://arxiv.org/abs/2501.02922)
+
+### Computational Foundational Work and Computer Vision Foundational Papers:
+  a. [CLIP_foundational_paper](https://arxiv.org/abs/2103.00020)
+  b. [CNN Review in Computer Vision](https://link.springer.com/article/10.1007/s10462-024-10721-6)
+  c. [Holistically Nested Edge Detection](https://arxiv.org/abs/1504.06375)
+  d. [Review paper on use of ViT in CV](https://ieeexplore.ieee.org/document/11007557)
+  e. [EDTER](https://arxiv.org/abs/2203.08566)
+  f. [Sim_VLM](https://arxiv.org/abs/2108.10904)
+  g. [Context Aware Padding](https://arxiv.org/abs/2109.07854)
+  h. [Coca](https://arxiv.org/abs/2205.01917)
+  i. [CLIP-IT](https://ieeexplore.ieee.org/document/11491958)
+
+### Histopathology:
+  j. [Feature Normalization](https://arxiv.org/abs/2503.19545) 
+  k. [Survey on Foundational Models](https://arxiv.org/abs/2501.15724)
+  l. [Fine Tuning Foundational Models](https://arxiv.org/abs/2607.22861)
+  m. [CONCH](https://www.nature.com/articles/s41591-024-02856-4)
+  n. [GECKO](https://arxiv.org/abs/2504.01009)
+  o. [HoverNet](https://arxiv.org/abs/1812.06499)
+  p. [NetAct](https://pubmed.ncbi.nlm.nih.gov/36575445/)
+  q. [SPARK](https://www.nature.com/articles/s41591-026-04357-y)
+  s. [TITAN](https://www.nature.com/articles/s41591-025-03982-3)
+  t. [TANGLE](https://arxiv.org/pdf/2405.11618)
+  u. [Label Free concept map MIL](https://arxiv.org/abs/2501.02922)
+
+  ### Spatial Genomics, ScRNA, BulkRNA and Pathway Analysis:
+  v. [SpatialScope](https://www.nature.com/articles/s41467-023-43629-w)
+
+
+  ### New Mutlimodal Papers:
+  w. [ConceptCLIP](https://www.nature.com/articles/s41551-026-01764-x)
+  x. [Causality in Biomarkers](https://www.nature.com/articles/s41551-026-01616-8)
+  
+
+
   
 
 
