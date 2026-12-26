@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<!-- EDIT: browser tab title and the description Google shows -->
+<title>Your Name</title>
+<meta name="description" content="Your Name, Your Position at Your Institution.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;1,400&display=swap">
+
+<style>
+/* EDIT: change these to recolour the whole site */
+:root {
+  --bg: #faf7f0;
+  --text: #2a2523;
+  --muted: #6e6761;
+  --accent: #8a475a;
+  --line: #e3ddd3;
+  --tag: #f0e8df;
+  --serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+  --sans: Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 80px; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.65 var(--sans); }
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+p { margin: 0 0 18px; }
+ul { list-style: none; margin: 0; padding: 0; }
+.wrap { max-width: 760px; margin: 0 auto; padding: 0 24px; }
+
+/* Top menu */
+.top { position: sticky; top: 0; z-index: 1; background: var(--bg); border-bottom: 1px solid var(--line); }
+.top .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 4px 24px; padding-top: 15px; padding-bottom: 15px; }
+.brand { font: 600 19px/1.4 var(--serif); color: var(--text); }
+.menu { display: flex; flex-wrap: wrap; gap: 2px 18px; font-size: 15px; }
+.menu a { color: var(--muted); }
+.menu a:hover { color: var(--accent); text-decoration: none; }
+
+/* Intro */
+.hero { display: flex; align-items: center; gap: 36px; padding-top: 54px; padding-bottom: 64px; }
+.photo { position: relative; flex: 0 0 180px; width: 180px; height: 180px; border-radius: 50%; overflow: hidden; display: grid; place-items: center; background: var(--tag); color: var(--muted); font-size: 14px; box-shadow: 0 4px 20px rgba(60, 40, 30, .12); }
+.photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+h1 { font: 600 42px/1.15 var(--serif); margin: 0 0 10px; }
+.hero p { margin: 0 0 5px; line-height: 1.5; }
+.role { font-weight: 600; }
+.muted { color: var(--muted); }
+.small { font-size: 15.5px; }
+.buttons { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 20px; }
+.btn { border: 1px solid var(--accent); border-radius: 2px; padding: 8px 18px; font-size: 15px; letter-spacing: .02em; }
+.btn.solid { background: var(--accent); color: #fff; }
+.btn:hover { text-decoration: none; opacity: .85; }
+
+/* Sections */
+section { padding-bottom: 48px; margin-bottom: 48px; border-bottom: 1px solid var(--line); }
+section:last-of-type { border: 0; margin-bottom: 0; }
+h2 { font: 600 17px/1.4 var(--serif); letter-spacing: .13em; text-transform: uppercase; color: var(--accent); margin: 0 0 28px; }
+h3 { font: 600 13px/1.4 var(--sans); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin: 34px 0 16px; }
+h2 + h3 { margin-top: 0; }
+.tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 26px; }
+.tags li { background: var(--tag); border-radius: 2px; padding: 4px 12px; font-size: 14px; }
+
+.items li { margin-bottom: 22px; font-size: 15px; line-height: 1.55; }
+.items p { margin: 0; }
+.title { font-size: 16px; font-weight: 600; }
+.venue { font-style: italic; color: var(--muted); }
+.row { display: flex; justify-content: space-between; gap: 20px; }
+.date { flex-shrink: 0; color: var(--muted); font-size: 14px; }
+.jobs li { border-left: 2px solid var(--line); padding-left: 16px; }
+.jobs li p:last-child { margin-top: 5px; }
+
+.awards li { display: grid; grid-template-columns: 90px 1fr; gap: 16px; padding: 10px 0; border-bottom: 1px solid var(--line); font-size: 15px; }
+.awards li:last-child { border: 0; }
+
+.gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 12px; }
+.gallery a { display: block; aspect-ratio: 1; background: var(--tag); overflow: hidden; }
+.gallery img { width: 100%; height: 100%; object-fit: cover; display: block; color: var(--muted); font-size: 14px; }
+
+footer { border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
+footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 20px; padding-top: 24px; padding-bottom: 28px; }
+
+@media (max-width: 640px) {
+  html { scroll-padding-top: 130px; }
+  .hero { flex-direction: column; align-items: flex-start; gap: 26px; padding-top: 36px; }
+  h1 { font-size: 36px; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+</style>
+</head>
+<body>
+
+<!-- ============ TOP MENU ============
+     If you delete a section below, delete its link here too. -->
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top">Your Name</a>
+    <nav class="menu" aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#research">Research</a>
+      <a href="#teaching">Teaching</a>
+      <a href="#writing">Writing</a>
+      <a href="#art">Art</a>
+      <a href="cv.pdf">CV</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap" id="top">
+
+  <!-- ============ INTRO ============ -->
+  <div class="hero">
+    <!-- Upload your picture as photo.jpg and it appears here -->
+    <div class="photo">Your photo<img src="photo.jpg" alt="Portrait of Your Name" onerror="this.remove()"></div>
+    <div>
+      <h1>Your Name</h1>
+      <p class="role">Your Position</p>
+      <p class="muted">Your Department, Your University</p>
+      <p class="muted small">Advised by <a href="https://example.com">Advisor Name</a></p>
+      <div class="buttons">
+        <a class="btn solid" href="cv.pdf">Curriculum Vitae</a>
+        <a class="btn" href="mailto:you@example.com">Email</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ ABOUT ============ -->
+  <section id="about">
+    <h2>About</h2>
+    <p>Write one or two sentences about your current role, who you work with, and what you are working on.</p>
+    <p>Describe your main research interests and the questions you care about.</p>
+    <p>Summarise your education and earlier experience.</p>
+    <ul class="tags">
+      <li>Interest one</li>
+      <li>Interest two</li>
+      <li>Interest three</li>
+    </ul>
+  </section>
+
+  <!-- ============ RESEARCH ============ -->
+  <section id="research">
+    <h2>Research</h2>
+
+    <h3>Publications</h3>
+    <ul class="items">
+      <!-- Copy from <li> to </li> to add another -->
+      <li>
+        <p class="muted">Your Name, Co-author Name (Year)</p>
+        <p class="title"><a href="https://example.com">Title of your paper</a></p>
+        <p class="venue">Journal Name, Volume(Issue): Pages</p>
+      </li>
+    </ul>
+
+    <h3>Conference Presentations</h3>
+    <ul class="items">
+      <li>
+        <p class="muted">Your Name (Year)</p>
+        <p class="title">Title of your talk or poster</p>
+        <p class="venue">Conference Name, City, Country</p>
+      </li>
+    </ul>
+
+    <h3>Research Experience</h3>
+    <ul class="items jobs">
+      <li>
+        <div class="row"><span class="title">Your Role</span><span class="date">Year–present</span></div>
+        <p class="muted">Lab or Institute, University · Supervisor Name</p>
+        <p>One sentence about what you did.</p>
+      </li>
+      <li>
+        <div class="row"><span class="title">Earlier Role</span><span class="date">Year–Year</span></div>
+        <p class="muted">Lab or Institute, University · Supervisor Name</p>
+        <p>One sentence about what you did.</p>
+      </li>
+    </ul>
+  </section>
+
+  <!-- ============ TEACHING ============ -->
+  <section id="teaching">
+    <h2>Teaching</h2>
+    <ul class="items">
+      <li>
+        <div class="row"><span class="title">Course Name</span><span class="date">Year</span></div>
+        <p class="muted">Teaching Assistant · Instructor Name</p>
+      </li>
+    </ul>
+  </section>
+
+  <!-- ============ WRITING ============ -->
+  <section id="writing">
+    <h2>Writing</h2>
+    <ul class="items">
+      <li>
+        <p class="title"><a href="https://example.com">Title of your article</a></p>
+        <p class="venue">Publication Name · Year</p>
+      </li>
+    </ul>
+  </section>
+
+  <!-- ============ AWARDS ============ -->
+  <section id="awards">
+    <h2>Awards</h2>
+    <ul class="awards">
+      <li><span class="muted">Year</span><span>Award name — what it was for</span></li>
+      <li><span class="muted">Year</span><span>Award name — what it was for</span></li>
+    </ul>
+  </section>
+
+  <!-- ============ ART ============ (rename to Projects, or delete) -->
+  <section id="art">
+    <h2>Art</h2>
+    <p>A sentence introducing this gallery.</p>
+    <div class="gallery">
+      <a href="art-1.jpg"><img src="art-1.jpg" alt="Describe image 1"></a>
+      <a href="art-2.jpg"><img src="art-2.jpg" alt="Describe image 2"></a>
+      <a href="art-3.jpg"><img src="art-3.jpg" alt="Describe image 3"></a>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section id="contact">
+    <h2>Contact</h2>
+    <p><a href="mailto:you@example.com">you@example.com</a><br>Your Department, Your University</p>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Your Name</span>
+    <span>Design inspired by <a href="https://garyking.org/mysite">GaryKing.org/mysite</a></span>
+  </div>
+</footer>
+
+</body>
+</html>
