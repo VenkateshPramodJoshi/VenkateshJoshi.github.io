@@ -1,0 +1,18 @@
+# YOUR PAPERS, THESES AND PREPRINTS
+# Copy a block (from "- title" to the last line) to add one. Delete a block to remove one.
+# Keep the spacing at the start of each line, and the quotation marks.
+# Optional lines you can add: code, page, bibtex, notes, image
+
+main:
+
+  - title: "Title of your paper"
+    authors: "<strong>Your Name</strong>, Coauthor Name, Coauthor Name"
+    conference_short: "Preprint"
+    conference: "Journal, conference or working paper, year"
+    pdf: "https://www.example.com/paper.pdf"
+    code: "https://github.com/yourusername/project"
+
+  - title: "Title of your thesis"
+    authors: "<strong>Your Name</strong>"
+    conference_short: "Thesis"
+    conference: "Master's thesis, Your University, year"
