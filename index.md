@@ -31,4 +31,4 @@ My research centers around mutlimodal integration of clinical data for disease p
 ## Links
 
 - [AiMedLab]([https://shiradkar.lab.iu.edu/)
-- [Article, talk or blog](https://www.example.com/): [short description]
+- [Session Moderator: Cancer Burden Across Indiana](https://cancer.iu.edu/education/events/cancer_burden_across_indiana.html)
