@@ -4,18 +4,20 @@ layout: homepage
 
 ## About
 
-I am a master's student in Department of Biomedical Engineering and Informatics at Luddy School of Informatics, Computing and Engineering, Indianapolis, working with [Dr.Rakesh Shiradkar](https://shiradkar.lab.iu.edu/) on multimodal integration of clincal modality in histopathology.
+I am a master's student in Department of Biomedical Engineering and Informatics at Luddy School of Informatics, Computing and Engineering, Indianapolis, working with [Dr.Rakesh Shiradkar](https://shiradkar.lab.iu.edu/) on multimodal integration of clincal modality in computational pathology.
 
 My research centers around mutlimodal integration of clinical data for disease prognosis prediction. I am specially interested in how the mutlimodal data including histopathology, language morphological concepts, spatial genomics and gene perturbations can improve patient survival outcomes.
 
 ## Research Interests
 
-- **[Area one]:** [topic, topic, topic]
-- **[Area two]:** [topic, topic, topic]
+- **Multimodal Imaging–Omics Integration**
+- **Prognostic Modelling**
+- **Multiple Instance Learning**
+- **Causal Inference**
 
 ## Research Experience
 
-- **[Research Assistant]**, [Lab, University], [2025 to present]<br>[What you did, the method you used, and what came out of it.]
+- **Graduate Research Assistant**, AiMedLab, [2025 to present]<br>[What you did, the method you used, and what came out of it.]
 - **[Research Intern]**, [Organisation], [Summer 2024]<br>[One sentence on the project.]
 
 {% include_relative _includes/publications.md %}
@@ -29,10 +31,6 @@ My research centers around mutlimodal integration of clinical data for disease p
 
 - **M.S in Bioinformatics**, Indiana University Purdue University Indianapolis, 2025 to 2027
 - **B.Tech and M.Tech in Biotechnology and Biochemical Engineering**, Indian Institute of Technology, Kharagpur, 2015 to 2020
-
-## Awards
-
-- **[Scholarship or prize]**, [2024]
 
 ## Links
 
