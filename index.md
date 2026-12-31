@@ -29,8 +29,8 @@ My research asks [the main question you care about]. I am especially interested 
 
 ## Education
 
-- **[M.S in Bioinformatics]**, [Indiana University Purdue University Indianapolis], [2025 to 2027]
-- **[B.Tech and M.Tech in Biotechnology and Biochemical Engineering]**, [Indian Institute of Technology, Kharagpur], [2015 to 2020]
+- **M.S in Bioinformatics**, Indiana University Purdue University Indianapolis, 2025 to 2027
+- **B.Tech and M.Tech in Biotechnology and Biochemical Engineering**, Indian Institute of Technology, Kharagpur, 2015 to 2020
 
 ## Awards
 
