@@ -2,9 +2,9 @@
 layout: homepage
 ---
 
-## About Me
+## About
 
-I am a [final-year / master's] student in [department] at [university], working with [supervisor](https://www.example.edu/) on [topic in one plain sentence].
+I am a master's student in Department of Biomedical Engineering and Informatics at Luddy School of Informatics, Computing and Engineering, Indianapolis, working with Dr.Rakesh Shiradkar(https://shiradkar.lab.iu.edu/) on multimodal integration of clincal modality in histopathology.
 
 My research asks [the main question you care about]. I am especially interested in [method or theme] and how it can help explain [problem].
 
