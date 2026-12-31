@@ -3,13 +3,13 @@
 title: "Venkatesh Pramod Joshi"
 position: "M.S. in Bioinformatics"
 affiliation: "Indiana University Purdue University Indianapolis"
-affiliation_link: "https://www.example.edu/"
+affiliation_link: "https://luddy.indianapolis.iu.edu/academics/departments/biomedical-engineering/index.html"
 email: "vpjoshi@iu.edu"
 description: "Your Name, student of Your Subject at Your University. Research, projects and links."
 
 # YOUR PHOTO
 # Replace the file assets/img/photo.jpg with your own, using the same name.
-avatar: "./assets/img/photo.jpg"
+avatar: "./assets/img/IMG_7764.jpg"
 
 # ICONS UNDER YOUR NAME
 # To switch one on, remove the "# " at the start of its line and put in your own address.
