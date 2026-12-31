@@ -12,8 +12,8 @@ My research centers around mutlimodal integration of clinical data for disease p
 
 - **Multimodal Imaging–Omics Integration**
 - **Prognostic Modelling**
-- **Multiple Instance Learning**
 - **Causal Inference**
+- **Spatial Transcriptomics**
 
 ## Research Experience
 
