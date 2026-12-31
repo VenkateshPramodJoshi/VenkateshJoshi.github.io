@@ -6,9 +6,7 @@ layout: homepage
 
 I am a master's student in Department of Biomedical Engineering and Informatics at Luddy School of Informatics, Computing and Engineering, Indianapolis, working with [Dr.Rakesh Shiradkar](https://shiradkar.lab.iu.edu/) on multimodal integration of clincal modality in histopathology.
 
-My research asks [the main question you care about]. I am especially interested in [method or theme] and how it can help explain [problem].
-
-**I am applying to PhD programmes starting in [Fall 2027]** and would like to work on [area].
+My research centers around mutlimodal integration of clinical data for disease prognosis prediction. I am specially interested in how the mutlimodal data including histopathology, language morphological concepts, spatial genomics and gene perturbations can improve patient survival outcomes.
 
 ## Research Interests
 
