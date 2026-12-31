@@ -4,7 +4,7 @@ layout: homepage
 
 ## About
 
-I am a master's student in Department of Biomedical Engineering and Informatics at Luddy School of Informatics, Computing and Engineering, Indianapolis, working with [Prof. Rakesh Shiradkar](https://shiradkar.lab.iu.edu/) on multimodal integration of clincal modality in computational pathology.
+I am a master's student in Department of Biomedical Engineering and Informatics at Luddy School of Informatics, Computing and Engineering, Indianapolis, working with [Prof. Rakesh Shiradkar](https://luddy.indianapolis.iu.edu/people/rakesh-shiradkar.html) on multimodal integration of clincal modality in computational pathology.
 
 My research centers around mutlimodal integration of clinical data for disease prognosis prediction. I am specially interested in how the mutlimodal data including histopathology, language morphological concepts, spatial genomics and gene perturbations can improve patient survival outcomes.
 
@@ -17,15 +17,11 @@ My research centers around mutlimodal integration of clinical data for disease p
 
 ## Research Experience
 
-- **Graduate Research Assistant**, AiMedLab, [2025 to present]<br>[What you did, the method you used, and what came out of it.]
-- **[Research Intern]**, [Organisation], [Summer 2024]<br>[One sentence on the project.]
+- **Graduate Research Assistant**, AiMedLab, Nov 2025 to present
 
-{% include_relative _includes/publications.md %}
+## Teaching Experience
 
-## Projects
-
-- [Project name](https://www.example.com/): [what it does and why it is useful, in one sentence.]
-- [Second project name](https://www.example.com/): [one sentence.]
+- **Graduate Teaching Assistant**, INFO-I 501, Jun 2026 - Dec 2026
 
 ## Education
 
@@ -34,6 +30,5 @@ My research centers around mutlimodal integration of clinical data for disease p
 
 ## Links
 
-- [Name of link](https://www.example.com/): [short description]
-- [Lab or department page](https://www.example.com/): [short description]
+- [AiMedLab]([https://shiradkar.lab.iu.edu/)
 - [Article, talk or blog](https://www.example.com/): [short description]
