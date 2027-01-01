@@ -26,12 +26,15 @@ My research centers around mutlimodal integration of clinical data for disease p
 ## News and Timeline
 
 ### 2026
+
 #### Journal Paper Under Preparation 
+
 ##### Bogale Y, Shah A, Joshi V, Biwalkar S, Gutta V, Nair V, Satturwar S, Murugan N, Yang J, Patel P, Jamaspishvili T, Bahler CD,
 Feldman MD, Shiradkar R. Microenvironment-aware computational pathology for prostate cancer recurrence prognostication through
 glandular and stromal morphology.
 
-#### Manuscripts and Abstracts Under Review
+#### Manuscripts and Abstracts Under Review 
+
 ##### Venkatesh Joshi, Yamlak Asrat Bogale, Swati Satturwar, Prateek Prasanna, Rakesh Shiradkar, Glandular and stromal concept
 activations associated with Biochemical Recurrence in prostatectomy whole-slide images, IEEE-ISBI 2027.
 
