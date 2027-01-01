@@ -6,7 +6,7 @@ layout: homepage
 
 I am a master's student in Department of Biomedical Engineering and Informatics at Luddy School of Informatics, Computing and Engineering, Indianapolis, working with [Prof. Rakesh Shiradkar](https://luddy.indianapolis.iu.edu/people/rakesh-shiradkar.html) on integration of clincal modalities in computational pathology.
 
-My research centers around mutlimodal integration of clinical data for disease prognosis prediction. I am specially interested in how the multimodal integration of histopathology, language morphological concepts, spatial genomics and gene perturbations can improve patient survival outcomes.
+My research centers around mutlimodal integration of clinical data for disease prognosis prediction. I am specially interested in how the multimodal integration of histopathology, morphological textual concepts, spatial genomics and gene perturbations can improve patient survival outcomes.
 
 ## Research Interests
 
