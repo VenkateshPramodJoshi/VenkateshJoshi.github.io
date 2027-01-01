@@ -23,6 +23,11 @@ My research centers around mutlimodal integration of clinical data for disease p
 
 - **Graduate Teaching Assistant**, INFO-I 501, Jun 2026 - Dec 2026
 
+## News and Timeline
+
+- **2026**
+- **2025**
+
 ## Education
 
 - **M.S in Bioinformatics**, Indiana University Purdue University Indianapolis, 2025 to 2027
