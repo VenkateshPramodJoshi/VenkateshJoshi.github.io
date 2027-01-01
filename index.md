@@ -26,7 +26,7 @@ My research centers around mutlimodal integration of clinical data for disease p
 ## News and Timeline
 
 ### 2026
-- Journal Paper Under Preparation***
+- Journal Paper Under Preparation 
 -- Bogale Y, Shah A, Joshi V, Biwalkar S, Gutta V, Nair V, Satturwar S, Murugan N, Yang J, Patel P, Jamaspishvili T, Bahler CD,
 Feldman MD, Shiradkar R. Microenvironment-aware computational pathology for prostate cancer recurrence prognostication through
 glandular and stromal morphology.
