@@ -29,6 +29,6 @@ My research centers around mutlimodal integration of clinical data for disease p
 - **B.Tech and M.Tech in Biotechnology and Biochemical Engineering**, Indian Institute of Technology, Kharagpur, 2015 to 2020
 
 ## Links
-
+- [Poster Presentation: IU Cancer Research Day, Poster #122](https://cancer.iu.edu/pdf/crd/abstracts/2026_crd_abstract_book.pdf)
 - [AiMedLab](https://shiradkar.lab.iu.edu/)
 - [Session Moderator: Cancer Burden Across Indiana](https://cancer.iu.edu/education/events/cancer_burden_across_indiana.html)
