@@ -38,9 +38,6 @@ My research centers around mutlimodal integration of clinical data for disease p
 ##### **Venkatesh Joshi, Yamlak Asrat Bogale, Swati Satturwar, Prateek Prasanna, Rakesh Shiradkar, Interpretable AI Model highlight stroma and gland concept activations on digitized H&E slides after Radical Prostatectomy prognostic of biochemical recurrence, AUA 2027.**
 
 
-
-**2025**
-
 ## Education
 
 - **M.S in Bioinformatics**, Indiana University Purdue University Indianapolis, 2025 to 2027
