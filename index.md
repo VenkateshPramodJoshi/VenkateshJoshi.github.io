@@ -4,7 +4,7 @@ layout: homepage
 
 ## About
 
-I am Venkatesh Joshi, a master's student in Department of Biomedical Engineering and Informatics at Luddy School of Informatics, Computing and Engineering, Indianapolis, working with [Prof. Rakesh Shiradkar](https://luddy.indianapolis.iu.edu/people/rakesh-shiradkar.html) on mutlimodal integration of clinical data for disease prognosis prediction.
+I am a master's student in Department of Biomedical Engineering and Informatics at Luddy School of Informatics, Computing and Engineering, Indianapolis, working with [Prof. Rakesh Shiradkar](https://luddy.indianapolis.iu.edu/people/rakesh-shiradkar.html) on mutlimodal integration of clinical data for disease prognosis prediction.
 
 Over the past year my research has centered around representation of multiple modalities in a single latent embedding space to improve prostate cancer recurrence prediction outcomes. I am specially interested in how the multimodal integration of histopathology, morphological concepts, spatial genomics and gene perturbations can improve patient survival outcomes.
 
