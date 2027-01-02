@@ -15,7 +15,7 @@ Over the past year my research has centered around representation of multiple mo
 - **Prognostic Modelling**                                         
 - **Causal Inference**
 - **Spatial Transcriptomics**
-- **Foundational Models**
+- **Multimodal Representation Learning**
 
 ## Research Experience
 
