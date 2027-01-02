@@ -10,10 +10,11 @@ My research centers around mutlimodal integration of clinical data for disease p
 
 ## Research Interests
 
-- **Multimodal Imaging–Omics Integration**.                         - **Reinforcement Learning**.
-- **Prognostic Modelling**                                          - **Foundational Models**.
+- **Multimodal Imaging–Omics Integration**
+- **Prognostic Modelling**                                         
 - **Causal Inference**
 - **Spatial Transcriptomics**
+- **Foundational Models**
 
 ## Research Experience
 
